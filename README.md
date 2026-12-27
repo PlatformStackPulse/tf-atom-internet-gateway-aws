@@ -22,7 +22,7 @@ Terraform atom module that provisions an AWS Internet Gateway and attaches it to
 
 ```hcl
 module "internet_gateway" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-internet-gateway-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-internet-gateway-aws.git?ref=v1.2.1"
 
   namespace = "eg"
   stage     = "prod"
